@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savannah Tennis Retreat — March 6–9, 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap');
+
+  :root {
+    --sage: #6B8F5E;
+    --sage-light: #dce8d6;
+    --sage-dark: #4a6b3f;
+    --sand: #f7f2ea;
+    --sand-dark: #e8dfd2;
+    --charcoal: #1a1a1a;
+    --warm-white: #fdfcfa;
+    --coral: #E8724A;
+    --coral-light: #fef0eb;
+    --coral-dark: #c95a35;
+    --teal: #2A9D8F;
+    --teal-light: #e0f5f2;
+    --teal-dark: #1f7a6f;
+    --gold: #E9C46A;
+    --gold-light: #fdf6e3;
+    --gold-dark: #c9a74a;
+    --navy: #264653;
+    --river-blue: #5b8fa8;
+    --river-light: #e6f0f5;
+    --cf-red: #DC2626;
+    --cf-orange: #F97316;
+    --cf-yellow: #FBBF24;
+    --cf-dark: #0f0f0f;
+    --plum: #7C3AED;
+    --plum-light: #f3eefc;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--warm-white);
+    color: var(--charcoal);
+    line-height: 1.6;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(26,26,26,0.97);
+    backdrop-filter: blur(12px);
+    padding: 0 2rem;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+  }
+  nav .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+  }
+  nav .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--gold);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+  }
+  nav .nav-links {
+    display: flex;
+    gap: 0.15rem;
+    list-style: none;
+    flex-wrap: wrap;
+  }
+  nav .nav-links a {
+    text-decoration: none;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.4rem 0.7rem;
+    border-radius: 6px;
+    transition: all 0.2s;
+  }
+  nav .nav-links a:hover { background: rgba(255,255,255,0.1); color: white; }
+  nav .nav-links a.active { background: var(--coral); color: white; }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem 5rem;
+    overflow: hidden;
+    background:
+      linear-gradient(135deg, rgba(38,70,83,0.88) 0%, rgba(42,157,143,0.82) 50%, rgba(107,143,94,0.85) 100%),
+      url('https://images.unsplash.com/photo-1587162146766-e06b1189b907?w=1600&q=80') center/cover;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('https://images.unsplash.com/photo-1587162146766-e06b1189b907?w=1600&q=80') center/cover;
+    z-index: -1;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 30px rgba(0,0,0,0.3);
+  }
+  .hero .subtitle {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+  .hero .dates {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 0.6rem 2rem;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: 1px solid rgba(255,255,255,0.3);
+  }
+
+  /* ── PHOTO BANNERS ── */
+  .photo-banner {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 2rem;
+  }
+  .photo-banner::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  }
+  .photo-banner h2 {
+    position: relative;
+    z-index: 1;
+    color: white;
+    border-bottom: none;
+    font-size: 2.2rem;
+    margin: 0;
+    padding: 0;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  /* ── PAGES / SECTIONS ── */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--navy);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--gold);
+  }
+
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--charcoal);
+    margin-bottom: 0.5rem;
+  }
+
+  p { margin-bottom: 1rem; font-size: 0.95rem; }
+
+  a { color: var(--teal-dark); }
+  a:hover { color: var(--coral); }
+
+  /* ── SUB-TABS ── */
+  .sub-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--sand-dark);
+    flex-wrap: wrap;
+  }
+  .sub-tab {
+    padding: 0.5rem 1.25rem;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 2px solid var(--sand-dark);
+    background: white;
+    color: var(--charcoal);
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+  .sub-tab:hover { border-color: var(--teal); color: var(--teal); background: white; }
+  .sub-tab.active { background: var(--navy); color: white; border-color: var(--navy); }
+  .sub-content { display: none; }
+  .sub-content.active { display: block; }
+
+  /* ── DAY CARDS ── */
+  .day-header {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--teal-dark) 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 12px 12px 0 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .day-header:first-of-type { margin-top: 0; }
+  .day-header .day-emoji { font-size: 1.3rem; }
+  .day-body {
+    border: 1px solid var(--sand-dark);
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    margin-bottom: 2rem;
+    background: white;
+  }
+
+  .event {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #f0ede8;
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+    transition: background 0.15s;
+  }
+  .event:hover { background: #fdfcfa; }
+  .event:last-child { border-bottom: none; }
+
+  .event-time {
+    min-width: 90px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    color: var(--coral);
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .event-details { flex: 1; }
+  .event-details h4 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: var(--navy);
+  }
+  .event-details p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.4rem;
+  }
+  .event-details .venue-link {
+    font-size: 0.82rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--teal-light);
+    padding: 4px 12px;
+    border-radius: 100px;
+    text-decoration: none;
+    color: var(--teal-dark);
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+  .event-details .venue-link:hover {
+    background: var(--teal);
+    color: white;
+  }
+  .event-details .address {
+    font-size: 0.82rem;
+    color: #999;
+    margin-top: 0.3rem;
+  }
+
+  /* ── CARDS GRID ── */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  .card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 1.5rem;
+    transition: all 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+  .card:hover {
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+  }
+  .card .tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 100px;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .card .tag.spa { background: #f5eaf0; color: #9b5c7e; }
+  .card .tag.crossfit { background: #fef2e8; color: var(--cf-orange); }
+  .card .tag.bar { background: var(--plum-light); color: var(--plum); }
+  .card .tag.food { background: var(--gold-light); color: var(--gold-dark); }
+  .card .tag.sight { background: var(--teal-light); color: var(--teal-dark); }
+
+  .card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; color: var(--navy); }
+  .card p { font-size: 0.88rem; color: #666; margin-bottom: 0.75rem; }
+
+  .card .btn {
+    display: inline-block;
+    background: var(--teal);
+    color: white;
+    text-decoration: none;
+    padding: 0.45rem 1.1rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+  .card .btn:hover { background: var(--teal-dark); color: white; transform: scale(1.02); }
+
+  /* ── IMAGE CARDS ── */
+  .img-card {
+    border-radius: 14px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #eee;
+    transition: all 0.25s;
+  }
+  .img-card:hover {
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    transform: translateY(-3px);
+  }
+  .img-card .img-top {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .img-card .img-top .tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(5px);
+  }
+  .img-card .img-body { padding: 1.25rem; }
+  .img-card .img-body h3 { font-size: 1.1rem; margin-bottom: 0.3rem; color: var(--navy); }
+  .img-card .img-body p { font-size: 0.88rem; color: #666; margin-bottom: 0.75rem; }
+
+  /* ── MAP SECTION ── */
+  .map-embed {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--teal-dark) 100%);
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: white;
+  }
+  .map-embed .map-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+  .map-embed h3 { color: white; font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .map-embed p { color: rgba(255,255,255,0.8); max-width: 500px; margin: 0 auto 1.25rem; }
+  .map-btn {
+    display: inline-block;
+    background: white;
+    color: var(--navy) !important;
+    text-decoration: none;
+    padding: 0.85rem 2.5rem;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  .map-btn:hover { transform: scale(1.05); box-shadow: 0 6px 25px rgba(0,0,0,0.3); color: var(--navy); }
+
+  /* ── HOTEL BANNER ── */
+  .hotel-banner {
+    background: linear-gradient(135deg, #f7f2ea 0%, #ece4d6 100%);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 1px solid var(--sand-dark);
+  }
+  .hotel-banner .hotel-info { flex: 1; min-width: 250px; }
+  .hotel-banner h3 { font-size: 1.5rem; margin-bottom: 0.25rem; color: var(--navy); }
+  .hotel-banner .hotel-since {
+    font-size: 0.82rem;
+    color: var(--coral);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .hotel-banner p { font-size: 0.9rem; color: #555; }
+  .hotel-banner .hotel-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.88rem;
+  }
+  .hotel-banner .hotel-meta span {
+    background: white;
+    padding: 0.6rem 1.1rem;
+    border-radius: 10px;
+    border: 1px solid var(--sand-dark);
+    font-weight: 500;
+  }
+
+  /* ── NOTES ── */
+  .note-box {
+    background: var(--gold-light);
+    border-left: 4px solid var(--gold);
+    padding: 1.1rem 1.25rem;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: #6b5a2a;
+  }
+  .note-box a { color: #6b5a2a; font-weight: 600; }
+
+  .note-box.blue {
+    background: var(--river-light);
+    border-left-color: var(--river-blue);
+    color: #3a6b80;
+  }
+  .note-box.blue a { color: #3a6b80; }
+
+  .note-box.green {
+    background: var(--teal-light);
+    border-left-color: var(--teal);
+    color: var(--teal-dark);
+  }
+
+  /* ══════════════════════════════════ */
+  /* CROSSFIT STYLES — OVER THE TOP    */
+  /* ══════════════════════════════════ */
+  .cf-hero {
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a0a00 40%, #2d0a00 100%);
+    padding: 4rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cf-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%; right: -50%; bottom: -50%;
+    background: radial-gradient(circle at 30% 50%, rgba(249,115,22,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 70% 50%, rgba(220,38,38,0.1) 0%, transparent 50%);
+    animation: cfPulse 4s ease-in-out infinite alternate;
+  }
+  @keyframes cfPulse {
+    0% { opacity: 0.5; transform: scale(1); }
+    100% { opacity: 1; transform: scale(1.1); }
+  }
+  .cf-hero * { position: relative; z-index: 1; }
+  .cf-hero .cf-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--cf-orange), var(--cf-red));
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 1.5rem;
+    animation: badgePop 2s ease-in-out infinite;
+  }
+  @keyframes badgePop {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+  .cf-hero h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    padding: 0;
+    margin-bottom: 0.75rem;
+    line-height: 1.1;
+  }
+  .cf-hero h2 span {
+    background: linear-gradient(90deg, var(--cf-orange), var(--cf-yellow), var(--cf-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .cf-hero .cf-tagline {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.7);
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .cf-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem auto;
+    max-width: 1000px;
+    padding: 0 2rem;
+  }
+  .cf-stat {
+    background: linear-gradient(135deg, rgba(249,115,22,0.1), rgba(220,38,38,0.05));
+    border: 1px solid rgba(249,115,22,0.2);
+    border-radius: 16px;
+    padding: 1.75rem;
+    text-align: center;
+  }
+  .cf-stat .num {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cf-orange);
+    display: block;
+    line-height: 1;
+  }
+  .cf-stat .label {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.6);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 0.3rem;
+  }
+
+  .cf-section {
+    background: #0f0f0f;
+    padding: 3rem 2rem;
+  }
+  .cf-section .inner {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .cf-section h3 {
+    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--cf-orange);
+  }
+  .cf-section h3 .emoji { font-size: 1.4rem; margin-right: 0.5rem; }
+
+  .cf-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+  .cf-benefit {
+    background: linear-gradient(145deg, #1a1a1a, #111);
+    border: 1px solid #333;
+    border-radius: 14px;
+    padding: 1.5rem;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .cf-benefit:hover {
+    border-color: var(--cf-orange);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(249,115,22,0.15);
+  }
+  .cf-benefit::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--cf-orange), var(--cf-red));
+  }
+  .cf-benefit .benefit-icon {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  .cf-benefit h4 {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.4rem;
+  }
+  .cf-benefit p {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.88rem;
+    margin: 0;
+  }
+
+  .cf-gym-card {
+    background: linear-gradient(145deg, #1a1a1a, #111);
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 1.25rem;
+    transition: all 0.3s;
+  }
+  .cf-gym-card:hover {
+    border-color: var(--cf-orange);
+    box-shadow: 0 8px 30px rgba(249,115,22,0.1);
+  }
+  .cf-gym-card .gym-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--cf-orange), var(--cf-red));
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.75rem;
+  }
+  .cf-gym-card h4 {
+    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .cf-gym-card p { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+  .cf-gym-card .gym-meta {
+    color: rgba(255,255,255,0.4);
+    font-size: 0.82rem;
+    margin-top: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .cf-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--cf-orange), var(--cf-red));
+    color: white !important;
+    text-decoration: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.2s;
+    margin-right: 0.5rem;
+  }
+  .cf-btn:hover { transform: scale(1.05); box-shadow: 0 4px 20px rgba(249,115,22,0.4); color: white; }
+  .cf-btn.alt {
+    background: transparent;
+    border: 2px solid var(--cf-orange);
+    color: var(--cf-orange) !important;
+  }
+  .cf-btn.alt:hover { background: var(--cf-orange); color: white !important; }
+
+  .cf-schedule {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+  }
+  .cf-schedule th {
+    background: linear-gradient(135deg, var(--cf-orange), var(--cf-red));
+    color: white;
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.82rem;
+  }
+  .cf-schedule th:first-child { border-radius: 10px 0 0 0; }
+  .cf-schedule th:last-child { border-radius: 0 10px 0 0; }
+  .cf-schedule td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #222;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.9rem;
+  }
+  .cf-schedule tr:hover td { background: rgba(249,115,22,0.05); }
+
+  .cf-cta {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, #1a0800 0%, #0f0f0f 100%);
+    border-top: 2px solid rgba(249,115,22,0.3);
+  }
+  .cf-cta h3 {
+    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-size: 2rem;
+    text-transform: uppercase;
+    border: none;
+    margin-bottom: 0.75rem;
+    padding: 0;
+  }
+  .cf-cta p { color: rgba(255,255,255,0.5); font-size: 0.95rem; margin-bottom: 1.5rem; }
+  .cf-cta .fire { font-size: 2rem; display: block; margin-bottom: 1rem; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--charcoal);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.82rem;
+  }
+  footer a { color: rgba(255,255,255,0.85); }
+
+  /* ── MOBILE ── */
+  .hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+  }
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .cf-hero h2 { font-size: 2rem; }
+    .hamburger { display: block; }
+    nav .nav-links {
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      right: 0;
+      background: rgba(26,26,26,0.98);
+      flex-direction: column;
+      padding: 1rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    nav .nav-links.open { display: flex; }
+    nav .nav-links a { padding: 0.75rem; }
+    .event { flex-direction: column; gap: 0.5rem; }
+    .hotel-banner { flex-direction: column; }
+    .photo-banner { height: 200px; }
+    .sub-tabs { gap: 0.35rem; }
+    .sub-tab { padding: 0.4rem 0.9rem; font-size: 0.78rem; }
+  }
+
+  /* ── section intro with image ── */
+  .section-intro {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+  .section-intro .intro-text { flex: 1; min-width: 250px; }
+  .section-intro .intro-img {
+    width: 320px;
+    height: 220px;
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+  @media (max-width: 768px) {
+    .section-intro .intro-img { width: 100%; height: 180px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ NAV ═══════════ -->
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="logo">&#127934; Savannah '26</a>
+    <button class="hamburger" id="hamburger-btn">&#9776;</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="active" data-page="home">Itinerary</a></li>
+      <li><a href="#explore" data-page="explore">Explore Savannah</a></li>
+      <li><a href="#food" data-page="food">Food &amp; Drinks</a></li>
+      <li><a href="#crossfit" data-page="crossfit">CrossFit</a></li>
+      <li><a href="#spa" data-page="spa">Spa &amp; Wellness</a></li>
+      <li><a href="#map" data-page="map">Maps</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<div class="hero">
+  <h1>Savannah Tennis Retreat</h1>
+  <p class="subtitle">The Marshall House &middot; Est. 1851</p>
+  <span class="dates">&#127934; Friday, March 6 &ndash; Monday, March 9, 2026</span>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: ITINERARY                            -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+<div class="photo-banner" style="background-image: linear-gradient(to right, rgba(38,70,83,0.85), rgba(42,157,143,0.7)), url('https://images.unsplash.com/photo-1622212337005-27599469a642?w=1400&q=80');">
+  <h2>&#128197; Your Weekend Itinerary</h2>
+</div>
+
+<section>
+
+  <!-- Hotel -->
+  <div class="hotel-banner">
+    <div class="hotel-info">
+      <h3>The Marshall House</h3>
+      <div class="hotel-since">Est. 1851 &middot; Savannah's Oldest Operating Hotel</div>
+      <p>123 E Broughton Street, in the heart of the Historic District. Superior King rooms facing Broughton Street. Daily wine receptions in the library and dining at 45 Bistro Restaurant &amp; Bar.</p>
+      <p style="margin-top:0.5rem;"><a href="http://www.marshallhouse.com" target="_blank">marshallhouse.com &#8599;</a></p>
+    </div>
+    <div class="hotel-meta">
+      <span>&#127919; <strong>Check-in:</strong> Fri, Mar 6 @ 3 PM</span>
+      <span>&#128666; <strong>Check-out:</strong> Mon, Mar 9</span>
+      <span>&#128719;&#65039; <strong>Rooms:</strong> 3 Superior Kings</span>
+    </div>
+  </div>
+
+  <!-- ── FRIDAY ── -->
+  <div class="day-header"><span class="day-emoji">&#127942;</span> Friday, March 6 &mdash; Arrival Day</div>
+  <div class="day-body">
+    <div class="event">
+      <div class="event-time">3:00 PM</div>
+      <div class="event-details">
+        <h4>Check In at The Marshall House</h4>
+        <p>Get settled in your Superior King rooms. Enjoy Broughton Street views and the hotel's historic charm — original fireplaces, wood floors, and claw-foot tubs.</p>
+        <div class="address">123 E Broughton St, Savannah, GA 31401</div>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">5:00 PM</div>
+      <div class="event-details">
+        <h4>Tennis Session (2 hours)</h4>
+        <p>Three courts, two coaches. Personalized instruction to start the weekend right.</p>
+        <a class="venue-link" href="https://maps.google.com/?q=Chatham+Racquet+Club+Savannah+GA" target="_blank">&#127934; Chatham Racquet Club</a>
+        <div class="address">80 Wedgefield Crossing, Savannah, GA 31405</div>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">8:45 PM</div>
+      <div class="event-details">
+        <h4>Welcome Dinner at Vic's on the River</h4>
+        <p>Kick off the trip at a fantastic restaurant right on the Savannah River.</p>
+        <a class="venue-link" href="http://www.vicsontheriver.com" target="_blank">&#127860; vicsontheriver.com</a>
+        <div class="address">26 East Bay Street, Savannah, GA 31401</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SATURDAY ── -->
+  <div class="day-header"><span class="day-emoji">&#9728;&#65039;</span> Saturday, March 7 &mdash; Sports &amp; the City</div>
+  <div class="day-body">
+    <div class="event">
+      <div class="event-time">Morning</div>
+      <div class="event-details">
+        <h4>Breakfast at The Marshall House</h4>
+        <p>Southern breakfast in the historic dining room — local pastries, seasonal fruit, and made-to-order hot dishes.</p>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">10:00 AM</div>
+      <div class="event-details">
+        <h4>Tennis Session (2 hours)</h4>
+        <p>Continue honing your game on the clay courts.</p>
+        <a class="venue-link" href="https://maps.google.com/?q=Chatham+Racquet+Club+Savannah+GA" target="_blank">&#127934; Chatham Racquet Club</a>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">1:00 PM</div>
+      <div class="event-details">
+        <h4>First Squares Culinary &amp; Cultural Walking Food Tour (3 hours)</h4>
+        <p>Guided tour through Savannah's historic squares — sample local delicacies at multiple restaurants while learning the city's history and culture.</p>
+        <a class="venue-link" href="https://savannahtasteexperience.com/food-tours/first-squares-food-tour/" target="_blank">&#128694; Savannah Taste Experience</a>
+        <div class="address">Check email confirmation for meeting point</div>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">9:00 PM</div>
+      <div class="event-details">
+        <h4>Dinner at The Grey</h4>
+        <p>Acclaimed restaurant in a restored 1938 Greyhound bus terminal. Innovative Southern cuisine with African and European influences.</p>
+        <a class="venue-link" href="https://thegreyrestaurant.com/" target="_blank">&#127860; thegreyrestaurant.com</a>
+        <div class="address">109 Martin Luther King Jr Blvd, Savannah, GA 31401</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SUNDAY ── -->
+  <div class="day-header"><span class="day-emoji">&#127774;</span> Sunday, March 8 &mdash; Grand Finale</div>
+  <div class="day-body">
+    <div class="event">
+      <div class="event-time">Morning</div>
+      <div class="event-details"><h4>Breakfast at The Marshall House</h4></div>
+    </div>
+    <div class="event">
+      <div class="event-time">10:00 AM</div>
+      <div class="event-details">
+        <h4>Tennis Session (2 hours)</h4>
+        <p>Focus on match play and games in your final session of the trip.</p>
+        <a class="venue-link" href="https://maps.google.com/?q=Chatham+Racquet+Club+Savannah+GA" target="_blank">&#127934; Chatham Racquet Club</a>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">1:00 PM</div>
+      <div class="event-details">
+        <h4>Brunch at Collins Quarter</h4>
+        <p>Australian caf&eacute; vibes with Southern flavor. Signature dishes like the Swine Time Beni and Avocado Smash pair perfectly with craft coffee or a lavender mimosa. First-come, first-served seating.</p>
+        <a class="venue-link" href="https://maps.google.com/?q=Collins+Quarter+Savannah+GA" target="_blank">&#127860; Collins Quarter</a>
+        <div class="address">621 Drayton St, Savannah, GA 31401</div>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">2:30 PM</div>
+      <div class="event-details">
+        <h4>Spa, Wine Tasting, or Free Time</h4>
+        <p>Your call — see the <a href="#spa">Spa &amp; Wellness page</a> for options, hit a <a href="#crossfit">CrossFit WOD</a>, or explore on your own.</p>
+      </div>
+    </div>
+    <div class="event">
+      <div class="event-time">6:40 PM</div>
+      <div class="event-details">
+        <h4>Sunset Riverboat Cruise &amp; Dinner</h4>
+        <p>Classic riverboat cruise along the Savannah River with live music, buffet dinner, and panoramic views. Check email for meeting point.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MONDAY ── -->
+  <div class="day-header"><span class="day-emoji">&#128075;</span> Monday, March 9 &mdash; Departure</div>
+  <div class="day-body">
+    <div class="event">
+      <div class="event-time">Morning</div>
+      <div class="event-details">
+        <h4>Final Breakfast &amp; Check Out</h4>
+        <p>Gather one last time for a relaxed breakfast before checking out of The Marshall House.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="note-box">
+    <strong>Trip organized by:</strong> Troy Manditch, Lux Group Ventures &middot; <a href="mailto:contact@luxgroupventures.com">contact@luxgroupventures.com</a>
+  </div>
+
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: EXPLORE SAVANNAH                     -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-explore">
+
+<div class="photo-banner" style="background-image: linear-gradient(to right, rgba(38,70,83,0.8), rgba(107,143,94,0.6)), url('https://images.unsplash.com/photo-1597466765990-64ad1c35dafc?w=1400&q=80');">
+  <h2>&#127979; Explore Savannah</h2>
+</div>
+
+<section>
+  <!-- Sub-tabs -->
+  <div class="sub-tabs">
+    <a class="sub-tab active" data-subtab="explore-overview">Overview</a>
+    <a class="sub-tab" data-subtab="explore-squares">The Squares</a>
+    <a class="sub-tab" data-subtab="explore-landmarks">Landmarks</a>
+    <a class="sub-tab" data-subtab="explore-tips">First-Timer Tips</a>
+  </div>
+
+  <!-- SUB: Overview -->
+  <div class="sub-content active" id="explore-overview">
+    <div class="section-intro">
+      <div class="intro-text">
+        <h3>Welcome to the Hostess City</h3>
+        <p>None of us have been to Savannah — so here's the deal. The Historic District covers just 2 square miles and is completely walkable. Savannah was planned around public squares in 1733, and 22 of the original 24 remain today. It's one of the most beautiful, atmospheric cities in the country.</p>
+        <p>The city also has an <strong>open container law</strong> — you can walk around the Historic District with a drink in a plastic cup (16 oz max). Most bars give you a to-go cup. Yes, seriously.</p>
+      </div>
+      <div class="intro-img" style="background-image: url('https://images.unsplash.com/photo-1587162146766-e06b1189b907?w=600&q=80');"></div>
+    </div>
+
+    <div class="note-box green">
+      <strong>Getting around:</strong> Everything is walkable from The Marshall House on Broughton Street. You won't need a car except for tennis at Chatham Racquet Club (~15 min drive).
+    </div>
+
+    <h3>Three Must-Hit Areas</h3>
+    <div class="card-grid">
+      <div class="img-card">
+        <div class="img-top" style="background-image: url('https://images.unsplash.com/photo-1625244512293-837da735fc3d?w=600&q=80');">
+          <span class="tag" style="color: var(--teal-dark);">Must-See</span>
+        </div>
+        <div class="img-body">
+          <h3>Forsyth Park</h3>
+          <p>30 acres of Spanish moss-draped oaks and Savannah's most iconic fountain. Great for a morning run. Saturday farmers market is excellent.</p>
+          <a class="btn" href="https://maps.google.com/?q=Forsyth+Park+Savannah+GA" target="_blank">Directions</a>
+        </div>
+      </div>
+      <div class="img-card">
+        <div class="img-top" style="background-image: url('https://images.unsplash.com/photo-1626894013531-a43d5a14b44c?w=600&q=80');">
+          <span class="tag" style="color: var(--teal-dark);">Nightlife Hub</span>
+        </div>
+        <div class="img-body">
+          <h3>River Street</h3>
+          <p>Old cotton warehouses now packed with boutiques, galleries, pubs, and restaurants along the Savannah River. Cobblestone — wear real shoes.</p>
+          <a class="btn" href="https://maps.google.com/?q=River+Street+Savannah+GA" target="_blank">Directions</a>
+        </div>
+      </div>
+      <div class="img-card">
+        <div class="img-top" style="background-image: url('https://images.unsplash.com/photo-1611348586804-61bf6c080437?w=600&q=80');">
+          <span class="tag" style="color: var(--teal-dark);">Shopping &amp; Jazz</span>
+        </div>
+        <div class="img-body">
+          <h3>City Market</h3>
+          <p>Artists' lofts, open-air caf&eacute;s, live jazz, and late-night energy. Four blocks of galleries, restaurants, and shops near Ellis Square.</p>
+          <a class="btn" href="https://maps.google.com/?q=City+Market+Savannah+GA" target="_blank">Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUB: Squares -->
+  <div class="sub-content" id="explore-squares">
+    <h3>The Famous 22 Squares</h3>
+    <p>Savannah was the first planned city in North America. Start on Bull Street at City Hall and walk south to Forsyth Park — you'll hit the most iconic squares in a 10-block stretch.</p>
+    <div class="card-grid">
+      <div class="card"><span class="tag sight">Must-See</span><h3>Forsyth Park</h3><p>The crown jewel. 30 acres, the iconic fountain, live oaks dripping with Spanish moss. Show up early for a peaceful morning run.</p><a class="btn" href="https://maps.google.com/?q=Forsyth+Park+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Famous</span><h3>Chippewa Square</h3><p>Where the "Forrest Gump" bench scene was filmed. The bench is now in the Savannah History Museum, but the square is gorgeous.</p><a class="btn" href="https://maps.google.com/?q=Chippewa+Square+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Dining</span><h3>Reynolds Square</h3><p>Right next to The Olde Pink House — one of Savannah's best restaurants and most photographed buildings.</p><a class="btn" href="https://maps.google.com/?q=Reynolds+Square+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Culture</span><h3>Ellis Square</h3><p>Johnny Mercer statue, interactive fountain. Adjacent to City Market for shopping and dining.</p><a class="btn" href="https://maps.google.com/?q=Ellis+Square+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Literary</span><h3>Lafayette Square</h3><p>Cathedral Basilica of St. John the Baptist and Flannery O'Connor's childhood home.</p><a class="btn" href="https://maps.google.com/?q=Lafayette+Square+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Gothic</span><h3>Monterey Square</h3><p>Featured in "Midnight in the Garden of Good and Evil." Quieter and hauntingly beautiful.</p><a class="btn" href="https://maps.google.com/?q=Monterey+Square+Savannah+GA" target="_blank">Directions</a></div>
+    </div>
+  </div>
+
+  <!-- SUB: Landmarks -->
+  <div class="sub-content" id="explore-landmarks">
+    <h3>Landmarks &amp; Hidden Gems</h3>
+    <div class="card-grid">
+      <div class="card"><span class="tag sight">Prettiest Street</span><h3>Jones Street</h3><p>Widely considered one of the prettiest streets in America. Brick row houses, iron railings, live oaks. A 5-minute walk from the hotel.</p><a class="btn" href="https://maps.google.com/?q=Jones+Street+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Historic</span><h3>Colonial Park Cemetery</h3><p>Oldest intact municipal cemetery in Savannah (closed to burials since 1853). Six atmospheric acres in the district's heart.</p><a class="btn" href="https://maps.google.com/?q=Colonial+Park+Cemetery+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Museum + Bar</span><h3>American Prohibition Museum</h3><p>Interactive history of Prohibition. Ends in Congress Street Up — a real speakeasy with period-correct cocktails.</p><a class="btn" href="https://www.americanprohibitionmuseum.com" target="_blank">Website</a></div>
+      <div class="card"><span class="tag sight">Architecture</span><h3>Cathedral of St. John the Baptist</h3><p>Stunning French Gothic cathedral. Remarkable stained glass. Largest Roman Catholic church in Georgia.</p><a class="btn" href="https://maps.google.com/?q=Cathedral+of+St+John+the+Baptist+Savannah+GA" target="_blank">Directions</a></div>
+    </div>
+  </div>
+
+  <!-- SUB: Tips -->
+  <div class="sub-content" id="explore-tips">
+    <h3>First-Timer Tips for Savannah</h3>
+    <div class="note-box">
+      <strong>&#127866; Open containers are legal.</strong> Grab a to-go cup (plastic, 16 oz max) from any bar and walk the Historic District with it. Most places will offer one.
+    </div>
+    <div class="note-box blue">
+      <strong>&#128694; You don't need a car.</strong> The entire Historic District is 2 square miles. Everything — restaurants, bars, squares, the hotel — is walkable. Only Chatham Racquet Club (tennis) requires a ride (~15 min).
+    </div>
+    <div class="note-box green">
+      <strong>&#127782;&#65039; March weather:</strong> Expect highs around 68–72&deg;F, lows around 50&deg;F. Perfect walking weather. Light layers, maybe a light jacket for evening.
+    </div>
+    <div class="note-box">
+      <strong>&#128248; Best photo spots:</strong> Forsyth Park fountain, Jones Street, Wormsloe Historic Site (the iconic live oak avenue), and the rooftop at Peregrin for a cityscape sunset.
+    </div>
+    <div class="note-box blue">
+      <strong>&#128176; Tipping:</strong> Standard 20% at restaurants. Uber/Lyft drivers appreciate tips for the short rides to Chatham Racquet Club.
+    </div>
+  </div>
+
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: FOOD & DRINKS                        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-food">
+
+<div class="photo-banner" style="background-image: linear-gradient(to right, rgba(196,135,58,0.8), rgba(38,70,83,0.7)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&q=80');">
+  <h2>&#127860; Food &amp; Drinks</h2>
+</div>
+
+<section>
+  <p>Your itinerary already covers several great restaurants. Here are additional spots and Savannah's bar scene — all walkable from The Marshall House.</p>
+
+  <h3>&#127860; On Your Itinerary</h3>
+  <div class="card-grid">
+    <div class="card"><span class="tag food">Friday Dinner</span><h3>Vic's on the River</h3><p>Upscale Southern dining directly on the Savannah River.</p><a class="btn" href="http://www.vicsontheriver.com" target="_blank">Website</a></div>
+    <div class="card"><span class="tag food">Saturday Dinner</span><h3>The Grey</h3><p>Restored 1938 Greyhound terminal. Innovative Southern cuisine with African and European influences.</p><a class="btn" href="https://thegreyrestaurant.com/" target="_blank">Website</a></div>
+    <div class="card"><span class="tag food">Sunday Brunch</span><h3>Collins Quarter</h3><p>Australian caf&eacute; meets Southern hospitality. Lavender mimosas and the Swine Time Beni.</p><a class="btn" href="https://maps.google.com/?q=Collins+Quarter+Savannah+GA" target="_blank">Directions</a></div>
+  </div>
+
+  <h3>&#11088; Worth Checking Out</h3>
+  <div class="card-grid">
+    <div class="card"><span class="tag food">Southern Icon</span><h3>The Olde Pink House</h3><p>Savannah's only 18th-century mansion restaurant. Seafood, prime beef, Southern classics on Reynolds Square.</p><a class="btn" href="https://maps.google.com/?q=The+Olde+Pink+House+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag food">Best in GA 2025</span><h3>Wexford</h3><p>USA Today's 2025 Best Restaurant in Georgia. Irish pub in City Market with live music.</p><a class="btn" href="https://maps.google.com/?q=Wexford+Savannah+GA+City+Market" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag food">Since 1933</span><h3>Crystal Beer Parlor</h3><p>A Savannah institution. Famous crab stew and craft beers.</p><a class="btn" href="https://maps.google.com/?q=Crystal+Beer+Parlor+Savannah+GA" target="_blank">Directions</a></div>
+  </div>
+
+  <h3>&#127867; Bars &amp; Nightlife</h3>
+  <div class="card-grid">
+    <div class="card"><span class="tag bar">Speakeasy</span><h3>Congress Street Up</h3><p>Hidden inside the Prohibition Museum. 1920s cocktails in an authentic speakeasy.</p><a class="btn" href="https://www.americanprohibitionmuseum.com" target="_blank">Website</a></div>
+    <div class="card"><span class="tag bar">Cocktails</span><h3>Artillery</h3><p>Upscale cocktail bar. Creative drinks, sophisticated atmosphere.</p><a class="btn" href="https://maps.google.com/?q=Artillery+bar+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag bar">Rooftop</span><h3>Peregrin at Perry Lane</h3><p>Stylish rooftop with panoramic Historic District views. Perfect for sunset.</p><a class="btn" href="https://maps.google.com/?q=Peregrin+Perry+Lane+Hotel+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag bar">Rooftop</span><h3>Electric Moon</h3><p>Energetic rooftop with DJ sets on weekends. Light-up cocktails, lively crowd.</p><a class="btn" href="https://maps.google.com/?q=Electric+Moon+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag bar">Champagne</span><h3>Bar Bubbly</h3><p>Intimate champagne lounge downtown. Spritzes and creative cocktails.</p><a class="btn" href="https://maps.google.com/?q=Bar+Bubbly+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag bar">Atmospheric</span><h3>Planters Tavern</h3><p>Basement bar beneath The Olde Pink House. Live piano, candlelight, classic cocktails.</p><a class="btn" href="https://maps.google.com/?q=Planters+Tavern+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag bar">Chill</span><h3>The Alley Cat Lounge</h3><p>Low-key neighborhood bar. Strong drinks, local feel.</p><a class="btn" href="https://maps.google.com/?q=Alley+Cat+Lounge+Savannah+GA" target="_blank">Directions</a></div>
+    <div class="card"><span class="tag bar">Live Show</span><h3>Savannah Smiles</h3><p>All-request dueling piano show. High energy, handcrafted cocktails.</p><a class="btn" href="https://maps.google.com/?q=Savannah+Smiles+Dueling+Pianos" target="_blank">Directions</a></div>
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: CROSSFIT                             -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-crossfit">
+
+<!-- CF HERO -->
+<div class="cf-hero">
+  <div class="cf-badge">&#128293; The Forge Awaits &#128293;</div>
+  <h2>You're on Vacation.<br><span>Your Fitness Isn't.</span></h2>
+  <p class="cf-tagline">Most people use travel as an excuse to skip the gym. You're not most people. Savannah has world-class boxes ready for drop-ins — and your body will thank you between all that Southern food and bourbon.</p>
+</div>
+
+<div class="cf-stats" style="background: #0f0f0f;">
+  <div class="cf-stat"><span class="num">3</span><span class="label">Elite Gyms</span></div>
+  <div class="cf-stat"><span class="num">60</span><span class="label">Min Classes</span></div>
+  <div class="cf-stat"><span class="num">6 AM</span><span class="label">Earliest Class</span></div>
+  <div class="cf-stat"><span class="num">&#8734;</span><span class="label">Excuses Destroyed</span></div>
+</div>
+
+<!-- Sub-tabs -->
+<div class="cf-section">
+  <div class="inner">
+    <div class="sub-tabs" style="border-bottom-color: #333;">
+      <a class="sub-tab active" data-subtab="crossfit-why" style="border-color:#333;color:white;">Why CrossFit</a>
+      <a class="sub-tab" data-subtab="crossfit-gyms" style="border-color:#333;color:rgba(255,255,255,0.6);">Savannah Gyms</a>
+      <a class="sub-tab" data-subtab="crossfit-schedule" style="border-color:#333;color:rgba(255,255,255,0.6);">Trip Schedule</a>
+    </div>
+
+    <!-- SUB: Why CrossFit -->
+    <div class="sub-content active" id="crossfit-why">
+      <h3><span class="emoji">&#128170;</span> Why CrossFit Is the Greatest Fitness Program Ever Created</h3>
+      <p style="color:rgba(255,255,255,0.7);font-size:0.95rem;margin-bottom:2rem;">Look. You could go on a jog. You could find a hotel gym with a broken treadmill and a set of 15-pound dumbbells. Or you could walk into a CrossFit box, get your soul rearranged in 60 minutes, and walk out a better human being. The choice seems obvious.</p>
+
+      <div class="cf-benefit-grid">
+        <div class="cf-benefit">
+          <div class="benefit-icon">&#128293;</div>
+          <h4>Metabolic Inferno</h4>
+          <p>CrossFit workouts burn 15-20 calories per minute. A single WOD torches what a treadmill does in twice the time. Science doesn't lie. Your Peloton does.</p>
+        </div>
+        <div class="cf-benefit">
+          <div class="benefit-icon">&#9201;&#65039;</div>
+          <h4>60 Minutes. That's It.</h4>
+          <p>Warm-up, skill, WOD, cool down. No wandering around a gym for 90 minutes doing bicep curls and checking your phone. Efficiency is king.</p>
+        </div>
+        <div class="cf-benefit">
+          <div class="benefit-icon">&#129309;</div>
+          <h4>Instant Community</h4>
+          <p>Walk into any box on earth and you have a tribe. No other fitness program lets you drop into a foreign city and immediately belong. CrossFitters are a different breed.</p>
+        </div>
+        <div class="cf-benefit">
+          <div class="benefit-icon">&#127947;&#65039;</div>
+          <h4>Functional Everything</h4>
+          <p>Every movement is something your body was designed to do. Squat, press, pull, hinge, carry. You're not training muscles — you're training for life. And tennis. Especially tennis.</p>
+        </div>
+        <div class="cf-benefit">
+          <div class="benefit-icon">&#129504;</div>
+          <h4>Mental Fortitude</h4>
+          <p>Nothing builds mental toughness like the last 30 seconds of an AMRAP when your lungs are on fire and your brain is screaming to stop. You learn what you're made of.</p>
+        </div>
+        <div class="cf-benefit">
+          <div class="benefit-icon">&#127828;</div>
+          <h4>Earn Your Calories</h4>
+          <p>We're in Savannah. There will be fried green tomatoes. There will be shrimp and grits. There will be bourbon. A morning WOD means you can eat all of it guilt-free. Math.</p>
+        </div>
+      </div>
+
+      <div style="background:linear-gradient(135deg,rgba(249,115,22,0.1),rgba(220,38,38,0.05));border:1px solid rgba(249,115,22,0.2);border-radius:14px;padding:2rem;margin-top:1.5rem;text-align:center;">
+        <p style="color:var(--cf-orange);font-family:'Oswald',sans-serif;font-size:1.4rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:0.5rem;">The Vacation Equation</p>
+        <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;margin:0;">Morning WOD + Tennis + Walking the Squares = Eating whatever you want at The Grey</p>
+      </div>
+    </div>
+
+    <!-- SUB: Gyms -->
+    <div class="sub-content" id="crossfit-gyms">
+      <h3><span class="emoji">&#127970;</span> Savannah's Finest Boxes</h3>
+      <p style="color:rgba(255,255,255,0.6);margin-bottom:1.5rem;">All three require prior CrossFit experience for drop-ins. Book online before showing up — these are small communities and they appreciate the heads-up.</p>
+
+      <div class="cf-gym-card">
+        <span class="gym-badge">&#11088; #1 Pick for Drop-Ins</span>
+        <h4>Victory Gym (CrossFit Y'all)</h4>
+        <p>Walkable from downtown. Incredible facility with welcoming coaches and a great community. 60-minute coach-led classes: warm-up, skill building, WOD, cool down. Reviews rave about the atmosphere and coaching quality.</p>
+        <div class="gym-meta">&#128222; (912) 600-8895 &nbsp;&middot;&nbsp; &#128231; ben@victorygymsavannah.com</div>
+        <a class="cf-btn" href="https://victorygymsavannah.com/drop-ins/" target="_blank">Book Drop-In</a>
+        <a class="cf-btn alt" href="https://victorygymsavannah.com/crossfit/" target="_blank">Class Info</a>
+      </div>
+
+      <div class="cf-gym-card">
+        <span class="gym-badge">Expert Coaching</span>
+        <h4>River Drive CrossFit</h4>
+        <p>Trent Williams (L-2 Trainer, USAW Level 1) and Danielle Williams (L-1 Trainer, 200+ hr yoga). Dedicated drop-in page — must have 6+ months experience. Great programming.</p>
+        <div class="gym-meta">&#128205; 3101 River Dr, Savannah, GA 31404 &nbsp;&middot;&nbsp; &#128222; 912-484-7895</div>
+        <a class="cf-btn" href="https://www.riverdrivecrossfit.com/drop-in" target="_blank">Book Drop-In</a>
+        <a class="cf-btn alt" href="https://www.riverdrivecrossfit.com/schedule" target="_blank">Schedule</a>
+      </div>
+
+      <div class="cf-gym-card">
+        <span class="gym-badge">Community Vibes</span>
+        <h4>CrossFit Reborn Savannah</h4>
+        <p>Community-focused box with drop-in options for experienced athletes. Check their site for class times and pricing.</p>
+        <a class="cf-btn" href="https://www.crossfitrebornsav.com/join" target="_blank">Details &amp; Drop-In</a>
+      </div>
+    </div>
+
+    <!-- SUB: Schedule -->
+    <div class="sub-content" id="crossfit-schedule">
+      <h3><span class="emoji">&#128197;</span> Your CrossFit Game Plan</h3>
+      <p style="color:rgba(255,255,255,0.6);margin-bottom:1.5rem;">Here's how to fit WODs around tennis, food tours, and fine dining. Early bird gets the gains.</p>
+
+      <table class="cf-schedule">
+        <thead>
+          <tr><th>Day</th><th>Window</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td style="font-weight:700;color:var(--cf-orange);">Fri 3/6</td><td>Before 4 PM</td><td>Check-in at 3 PM, Tennis at 5 PM, Dinner at 8:45. Afternoon class works if you arrive early.</td></tr>
+          <tr><td style="font-weight:700;color:var(--cf-orange);">Sat 3/7</td><td>6:00 – 8:00 AM</td><td>Tennis at 10 AM, Food Tour at 1 PM. Early bird class is perfect.</td></tr>
+          <tr><td style="font-weight:700;color:var(--cf-orange);">Sun 3/8</td><td>6:00 – 8:00 AM</td><td>Tennis at 10 AM, Brunch at 1 PM. Same play — hit it early.</td></tr>
+        </tbody>
+      </table>
+
+      <div style="background:linear-gradient(135deg,rgba(249,115,22,0.08),transparent);border:1px solid #333;border-radius:14px;padding:1.5rem;margin-top:1.5rem;">
+        <p style="color:rgba(255,255,255,0.8);font-size:0.9rem;margin:0;">
+          <strong style="color:var(--cf-orange);">&#128161; Pro tip:</strong> Victory Gym is the closest to downtown and the easiest logistics-wise. Hit a 6 AM class, walk back, grab breakfast at The Marshall House, and you're ready for tennis by 10. Peak performance lifestyle.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="cf-cta">
+  <span class="fire">&#128293;&#128170;&#128293;</span>
+  <h3>Don't Let Vacation Be an Excuse</h3>
+  <p>The best version of you shows up even when nobody's watching. Book your drop-in now.</p>
+  <a class="cf-btn" href="https://victorygymsavannah.com/drop-ins/" target="_blank" style="font-size:1rem;padding:0.8rem 2.5rem;">Book a Drop-In at Victory Gym &#8599;</a>
+</div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: SPA                                  -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-spa">
+
+<div class="photo-banner" style="background-image: linear-gradient(to right, rgba(155,92,126,0.8), rgba(38,70,83,0.7)), url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1400&q=80');">
+  <h2>&#128134; Spa &amp; Wellness</h2>
+</div>
+
+<section>
+  <p>Sunday afternoon (2:30 PM onward) is designated free time before the 6:40 PM riverboat cruise. Four spa options, from luxury resort to a 2-minute walk from the hotel.</p>
+
+  <div class="card-grid">
+    <div class="card" style="border-top: 3px solid #9b5c7e;">
+      <span class="tag spa">2-Min Walk &#11088;</span>
+      <h3>Milan Day Spa</h3>
+      <p>Full-service spa right on Broughton Street — literally a 2-minute walk from The Marshall House. The most convenient option by far.</p>
+      <a class="btn" href="https://milandayspa.com" target="_blank" style="background:#9b5c7e;">Book Now &#8599;</a>
+    </div>
+    <div class="card" style="border-top: 3px solid #9b5c7e;">
+      <span class="tag spa">Luxury Resort</span>
+      <h3>Heavenly Spa by Westin</h3>
+      <p>Full luxury spa at the Westin Savannah Harbor resort. Worth the trip across the river for a premium, resort-level treatment.</p>
+      <a class="btn" href="https://www.marriott.com/en-us/hotels/savwi-the-westin-savannah-harbor-golf-resort-and-spa/spa/" target="_blank" style="background:#9b5c7e;">Book Now &#8599;</a>
+    </div>
+    <div class="card" style="border-top: 3px solid #9b5c7e;">
+      <span class="tag spa">Boutique</span>
+      <h3>Sweet Water Spa</h3>
+      <p>Intimate, relaxing atmosphere. Great if you want something low-key and personal.</p>
+      <a class="btn" href="https://sweetwater-spa.com" target="_blank" style="background:#9b5c7e;">Book Now &#8599;</a>
+    </div>
+    <div class="card" style="border-top: 3px solid #9b5c7e;">
+      <span class="tag spa">Modern Wellness</span>
+      <h3>Temple Day Spa</h3>
+      <p>Skincare focus — facials, peels, and targeted treatments. Modern vibe.</p>
+      <a class="btn" href="https://thisistemple.com" target="_blank" style="background:#9b5c7e;">Book Now &#8599;</a>
+    </div>
+  </div>
+
+  <div class="note-box">
+    <strong>&#9200; Timing note:</strong> Riverboat cruise boards at 6:40 PM Sunday. Milan Day Spa on Broughton is 2 minutes from the hotel — easiest turnaround. Westin is across the river and needs more transit time.
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: MAPS                                 -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-map">
+
+<div class="photo-banner" style="background-image: linear-gradient(to right, rgba(66,133,244,0.85), rgba(38,70,83,0.7)), url('https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?w=1400&q=80');">
+  <h2>&#128506; Maps &amp; Directions</h2>
+</div>
+
+<section>
+  <!-- Sub-tabs -->
+  <div class="sub-tabs">
+    <a class="sub-tab active" data-subtab="map-saved">Saved Map</a>
+    <a class="sub-tab" data-subtab="map-venues">All Venues</a>
+    <a class="sub-tab" data-subtab="map-quicklinks">Quick Links</a>
+  </div>
+
+  <!-- SUB: Saved Map -->
+  <div class="sub-content active" id="map-saved">
+    <div class="map-embed">
+      <div class="map-icon">&#128506;</div>
+      <h3>Our Savannah Trip Map</h3>
+      <p>All pinned locations for the weekend — restaurants, tennis, hotel, and more — on one shared Google Map.</p>
+      <a class="map-btn" href="https://www.google.com/maps/@/data=!3m1!4b1!4m3!11m2!2snzU4o7bbt4SQSXVxtGbwQA!4sixH9ncRwYqM" target="_blank">Open Full Map in Google Maps &#8599;</a>
+    </div>
+  </div>
+
+  <!-- SUB: Venues -->
+  <div class="sub-content" id="map-venues">
+    <h3>All Trip Venues</h3>
+    <div class="card-grid">
+      <div class="card"><span class="tag sight">Hotel</span><h3>The Marshall House</h3><p>123 E Broughton St — Home base.</p><a class="btn" href="https://maps.google.com/?q=The+Marshall+House+123+E+Broughton+St+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag sight">Tennis</span><h3>Chatham Racquet Club</h3><p>80 Wedgefield Crossing — All 3 sessions.</p><a class="btn" href="https://maps.google.com/?q=Chatham+Racquet+Club+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag food">Fri Dinner</span><h3>Vic's on the River</h3><p>26 East Bay St</p><a class="btn" href="https://maps.google.com/?q=Vics+on+the+River+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag food">Sat Dinner</span><h3>The Grey</h3><p>109 MLK Jr Blvd</p><a class="btn" href="https://maps.google.com/?q=The+Grey+Restaurant+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag food">Sun Brunch</span><h3>Collins Quarter</h3><p>621 Drayton St</p><a class="btn" href="https://maps.google.com/?q=Collins+Quarter+621+Drayton+St+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag spa">Spa</span><h3>Milan Day Spa</h3><p>On Broughton St — 2 min from hotel</p><a class="btn" href="https://maps.google.com/?q=Milan+Day+Spa+Broughton+Savannah+GA" target="_blank">Directions</a></div>
+      <div class="card"><span class="tag crossfit">CrossFit</span><h3>Victory Gym</h3><p>Closest CF box to downtown</p><a class="btn" href="https://maps.google.com/?q=Victory+Gym+Savannah+GA" target="_blank">Directions</a></div>
+    </div>
+  </div>
+
+  <!-- SUB: Quick Links -->
+  <div class="sub-content" id="map-quicklinks">
+    <h3>Quick Direction Links</h3>
+    <p>Tap any link below to open turn-by-turn directions from The Marshall House in Google Maps.</p>
+    <div style="display:flex;flex-direction:column;gap:0.75rem;max-width:500px;">
+      <a href="https://www.google.com/maps/dir/The+Marshall+House+Savannah+GA/Chatham+Racquet+Club+Savannah+GA" target="_blank" style="display:flex;align-items:center;gap:1rem;padding:1rem;background:white;border:1px solid #eee;border-radius:10px;text-decoration:none;color:var(--navy);font-weight:600;transition:all 0.2s;">
+        <span style="font-size:1.5rem;">&#127934;</span>
+        <span>Hotel &#8594; Chatham Racquet Club (Tennis)</span>
+      </a>
+      <a href="https://www.google.com/maps/dir/The+Marshall+House+Savannah+GA/Vics+on+the+River+Savannah+GA" target="_blank" style="display:flex;align-items:center;gap:1rem;padding:1rem;background:white;border:1px solid #eee;border-radius:10px;text-decoration:none;color:var(--navy);font-weight:600;transition:all 0.2s;">
+        <span style="font-size:1.5rem;">&#127860;</span>
+        <span>Hotel &#8594; Vic's on the River (Fri Dinner)</span>
+      </a>
+      <a href="https://www.google.com/maps/dir/The+Marshall+House+Savannah+GA/The+Grey+Restaurant+Savannah+GA" target="_blank" style="display:flex;align-items:center;gap:1rem;padding:1rem;background:white;border:1px solid #eee;border-radius:10px;text-decoration:none;color:var(--navy);font-weight:600;transition:all 0.2s;">
+        <span style="font-size:1.5rem;">&#127860;</span>
+        <span>Hotel &#8594; The Grey (Sat Dinner)</span>
+      </a>
+      <a href="https://www.google.com/maps/dir/The+Marshall+House+Savannah+GA/Collins+Quarter+Savannah+GA" target="_blank" style="display:flex;align-items:center;gap:1rem;padding:1rem;background:white;border:1px solid #eee;border-radius:10px;text-decoration:none;color:var(--navy);font-weight:600;transition:all 0.2s;">
+        <span style="font-size:1.5rem;">&#127860;</span>
+        <span>Hotel &#8594; Collins Quarter (Sun Brunch)</span>
+      </a>
+      <a href="https://www.google.com/maps/dir/The+Marshall+House+Savannah+GA/Victory+Gym+Savannah+GA" target="_blank" style="display:flex;align-items:center;gap:1rem;padding:1rem;background:white;border:1px solid #eee;border-radius:10px;text-decoration:none;color:var(--navy);font-weight:600;transition:all 0.2s;">
+        <span style="font-size:1.5rem;">&#128170;</span>
+        <span>Hotel &#8594; Victory Gym (CrossFit)</span>
+      </a>
+    </div>
+  </div>
+
+</section>
+</div>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <p>&#127934; Savannah Tennis Retreat &middot; March 6&ndash;9, 2026 &middot; Organized by <a href="mailto:contact@luxgroupventures.com">Troy Manditch, Lux Group Ventures</a></p>
+</footer>
+
+<!-- ═══════════ JS ═══════════ -->
+<script>
+(function() {
+  // ── PAGE NAVIGATION ──
+  function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(function(p) { p.classList.remove('active'); });
+    var target = document.getElementById('page-' + pageId);
+    if (target) target.classList.add('active');
+    document.querySelectorAll('.nav-links a').forEach(function(a) {
+      if (a.dataset.page === pageId) { a.classList.add('active'); }
+      else { a.classList.remove('active'); }
+    });
+    var navLinks = document.getElementById('nav-links');
+    if (navLinks) navLinks.classList.remove('open');
+    window.scrollTo(0, 0);
+  }
+
+  // Listen for hash changes
+  function handleHash() {
+    var hash = window.location.hash.replace('#', '') || 'home';
+    showPage(hash);
+  }
+  window.addEventListener('hashchange', handleHash);
+
+  // Handle nav link clicks
+  document.querySelectorAll('.nav-links a[data-page]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      var pageId = this.dataset.page;
+      window.location.hash = '#' + pageId;
+    });
+  });
+
+  // Handle logo click
+  var logo = document.querySelector('.logo');
+  if (logo) {
+    logo.addEventListener('click', function(e) {
+      window.location.hash = '#home';
+    });
+  }
+
+  // Handle internal links (spa, crossfit links in itinerary)
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    // Only handle our page hashes, not generic anchors
+    var pages = ['home','explore','food','crossfit','spa','map'];
+    var pageId = href.replace('#', '');
+    if (pages.indexOf(pageId) !== -1) {
+      e.preventDefault();
+      window.location.hash = href;
+    }
+  });
+
+  // ── HAMBURGER MENU ──
+  var hamburger = document.getElementById('hamburger-btn');
+  if (hamburger) {
+    hamburger.addEventListener('click', function() {
+      var navLinks = document.getElementById('nav-links');
+      if (navLinks) navLinks.classList.toggle('open');
+    });
+  }
+
+  // ── SUB-TAB NAVIGATION ──
+  document.querySelectorAll('.sub-tab[data-subtab]').forEach(function(tab) {
+    tab.addEventListener('click', function(e) {
+      e.preventDefault();
+      var targetId = this.dataset.subtab;
+      // Figure out which page we're in
+      var pageEl = this.closest('.page') || this.closest('.cf-section');
+      if (!pageEl) {
+        // For crossfit sub-tabs which are inside cf-section, find the page wrapper
+        pageEl = this.closest('#page-crossfit') || document.getElementById('page-crossfit');
+      }
+      var parentPage = pageEl || document;
+      // Deactivate all sub-content and sub-tabs within this page context
+      var section = this.closest('section') || this.closest('.inner') || this.closest('.cf-section');
+      if (section) {
+        section.querySelectorAll('.sub-content').forEach(function(s) { s.classList.remove('active'); });
+        section.querySelectorAll('.sub-tab').forEach(function(t) { t.classList.remove('active'); });
+      }
+      // Activate target
+      var target = document.getElementById(targetId);
+      if (target) target.classList.add('active');
+      this.classList.add('active');
+    });
+  });
+
+  // ── INIT: load correct page from URL hash ──
+  handleHash();
+})();
+</script>
+
+</body>
+</html>
